@@ -1,3 +1,5 @@
+### Attributes available for home.nix: https://mynixos.com/home-manager/options
+
 { lib, pkgs, ... }:
 {
 	home = {
@@ -5,6 +7,7 @@
 			hello
 			cowsay
 			lolcat
+			tmux
 		];
 
 		username = "ruslan";
