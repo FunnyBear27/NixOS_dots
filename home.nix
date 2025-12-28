@@ -6,7 +6,7 @@
 		];
 
 		username = "ruslan";
-		homedirectory = "/home/ruslan";
+		homeDirectory = "/home/ruslan";
 
 		stateVersion = "23.11";
 	};
