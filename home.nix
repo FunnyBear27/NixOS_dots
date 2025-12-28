@@ -8,4 +8,6 @@
 		username = "ruslan";
 		homedirectory = "/home/ruslan";
 
-		stateVersion = "23.11"
+		stateVersion = "23.11";
+	};
+}
