@@ -15,7 +15,7 @@
 			pkgs = import nixpkgs { inherit system; };
 		in {
 			homeConfigurations = {
-				ruslan = home-manager.lib.homeManagerConfigurations {
+				ruslan = home-manager.lib.homeManagerConfiguration {
 					inherit pkgs;
 					modules = [ ./home.nix ];
 				};
