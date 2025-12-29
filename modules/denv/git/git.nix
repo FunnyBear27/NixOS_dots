@@ -1,3 +1,5 @@
+# https://www.mankier.com/1/git-config
+
 { config, pkgs, ... }:
 {
 
@@ -5,8 +7,7 @@
 
 	programs.git = {
   		enable = true;
-  		userName = "Ruslan";
-  		userEmail = "nmlovelife@gmail.com";
-  		extraConfig.init.defaultBranch = "main";
-};
-
+  		settings.user.name = "Ruslan";
+  		settings.user.email = "nmlovelife@gmail.com";
+	};
+}
