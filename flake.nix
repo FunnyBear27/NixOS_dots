@@ -22,7 +22,10 @@
 			homeConfigurations = {
 				ruslan = home-manager.lib.homeManagerConfiguration {
 					inherit pkgs;
-					modules = [ ./home.nix ];
+					modules = [ 
+						./home.nix 
+						inputs.stylix.homeManagerModules.stylix
+					];
 				};
 			};
 		};

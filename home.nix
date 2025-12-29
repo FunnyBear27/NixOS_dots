@@ -4,6 +4,8 @@
 {
 	imports = [
 		./modules/apps/libreoffice/libreoffice.nix
+		./modules/cli/alacritty/alacritty.nix
+		./modules/denv/stylix/stylix.nix
 	];
 
 	home = {
@@ -13,6 +15,9 @@
 			lolcat
 			fastfetch
 			tmux
+			thunderbird
+			obsidian
+			gnumake
 		];
 
 		username = "ruslan";
