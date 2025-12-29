@@ -6,6 +6,7 @@
 		./modules/apps/libreoffice/libreoffice.nix
 		./modules/cli/alacritty/alacritty.nix
 		./modules/denv/stylix/stylix.nix
+		./modules/denv/git/git.nix
 	];
 
 	home = {
@@ -23,7 +24,6 @@
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";
 		
-
 		stateVersion = "23.11";
 	};
 
