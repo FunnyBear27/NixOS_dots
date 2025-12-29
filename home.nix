@@ -2,6 +2,9 @@
 
 { config, lib, pkgs, ... }:
 {
+	imports = [
+		./modules/apps/libreoffice.nix
+	]
 	home = {
 		packages = with pkgs; [
 			hello
@@ -17,5 +20,7 @@
 
 		stateVersion = "23.11";
 	};
+
+	programs.
 
 }
