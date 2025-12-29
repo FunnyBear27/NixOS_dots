@@ -7,6 +7,7 @@
 			hello
 			cowsay
 			lolcat
+			fastfetch
 			tmux
 		];
 
@@ -16,4 +17,5 @@
 
 		stateVersion = "23.11";
 	};
+
 }
