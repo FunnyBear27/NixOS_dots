@@ -3,7 +3,7 @@
 { config, lib, pkgs, ... }:
 {
 	imports = [
-		./modules/apps/libreoffice.nix
+		./modules/apps/libreoffice/libreoffice.nix
 	];
 
 	home = {
