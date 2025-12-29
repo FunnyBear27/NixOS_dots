@@ -1,6 +1,6 @@
 ### Attributes available for home.nix: https://mynixos.com/home-manager/options
 
-{ lib, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 {
 	home = {
 		packages = with pkgs; [
@@ -8,11 +8,11 @@
 			cowsay
 			lolcat
 			tmux
-			nixvim
 		];
 
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";
+		
 
 		stateVersion = "23.11";
 	};
