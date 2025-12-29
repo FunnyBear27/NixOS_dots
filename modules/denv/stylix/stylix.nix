@@ -3,7 +3,7 @@
 {
 	stylix = {
 		enable = true;
-		image = ~/Pictures/Wallpaper.png;
+		image = ../../../../Pictures/Wallpaper.png;
 	};
 
 }
