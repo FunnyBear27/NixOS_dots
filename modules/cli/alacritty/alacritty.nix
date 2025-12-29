@@ -1,5 +1,5 @@
 { config, lib, pkgs, ... }: { 
-	programs.alacrity = {
+	programs.alacritty = {
 		enable = true;
 	};
 }
