@@ -4,7 +4,8 @@
 {
 	imports = [
 		./modules/apps/libreoffice.nix
-	]
+	];
+
 	home = {
 		packages = with pkgs; [
 			hello
