@@ -8,6 +8,7 @@
 			cowsay
 			lolcat
 			tmux
+			nixvim
 		];
 
 		username = "ruslan";
