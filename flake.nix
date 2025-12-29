@@ -6,6 +6,11 @@
 			url = "github:nix-community/home-manager";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+
+		stylix = {
+			url = "github:nix-community/stylix";
+      			inputs.nixpkgs.follows = "nixpkgs";
+		};
 	};
 
 	outputs = { nixpkgs, home-manager, ... }@inputs:
@@ -14,13 +19,6 @@
 			system = "x86_64-linux";
 			pkgs = import nixpkgs { inherit system; };
 		in {
-			nixosConfigurations = {
-				ruslan = lib.nixosSystem {
-					inherit system;
-					modules = [./configuration.nix];
-				};
-			};
-
 			homeConfigurations = {
 				ruslan = home-manager.lib.homeManagerConfiguration {
 					inherit pkgs;
