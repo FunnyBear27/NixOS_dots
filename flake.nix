@@ -46,8 +46,8 @@
 					inherit pkgs;
 					modules = [ 
 						./home.nix 
-						inputs.stylix.homeManagerModules.stylix
-						inputs.nixvim.homeManagerModules.nixvim
+						inputs.stylix.homeModules.stylix
+						inputs.nixvim.homeModules.nixvim
 					];
 				};
 			};
