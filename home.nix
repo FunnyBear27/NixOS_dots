@@ -8,6 +8,7 @@
 		./modules/denv/stylix/stylix.nix
 		./modules/denv/git/git.nix
 		./modules/cli/nixvim/nixvim.nix
+		./modules/denv/sway/sway.nix
 	];
 
 	home = {
