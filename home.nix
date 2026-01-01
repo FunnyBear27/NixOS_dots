@@ -7,6 +7,7 @@
 		./modules/cli/alacritty/alacritty.nix
 		./modules/denv/stylix/stylix.nix
 		./modules/denv/git/git.nix
+		./modules/cli/nixvim/nixvim.nix
 	];
 
 	home = {
@@ -26,6 +27,4 @@
 		
 		stateVersion = "23.11";
 	};
-
-
 }

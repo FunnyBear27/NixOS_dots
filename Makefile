@@ -14,3 +14,9 @@ clean:
 fix-stylix:
 	rm ~/.gtkrc-2.0.backup
 	home-manager switch -b backup --flake .#ruslan
+
+.PHONY: fix-stylix-no-rm
+fix-stylix-no-rm:
+	home-manager switch -b backup --flake .#ruslan
+
+
