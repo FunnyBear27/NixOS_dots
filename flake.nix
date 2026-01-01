@@ -30,7 +30,7 @@
         				./hosts/${host}/configuration.nix
         				./hosts/${host}/hardware-configuration.nix
 
-        				stylix.nixosModules.stylix
+        				inputs.stylix.nixosModules.stylix
 
         				# OPTIONAL: integrate HM into NixOS (you can skip this if HM is standalone)
         				# home-manager.nixosModules.home-manager
