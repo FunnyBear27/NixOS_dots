@@ -11,6 +11,9 @@
 			url = "github:nix-community/stylix";
       			inputs.nixpkgs.follows = "nixpkgs";
 		};
+		nixvim = {
+    			url = "github:nix-community/nixvim";
+		};
 	};
 
 	outputs = { nixpkgs, home-manager, ... }@inputs:
@@ -44,6 +47,7 @@
 					modules = [ 
 						./home.nix 
 						inputs.stylix.homeManagerModules.stylix
+						inputs.nixvim.homeManagerModules.nixvim
 					];
 				};
 			};
