@@ -8,5 +8,5 @@ clean:
 
 .PHONY: fix-stylix
 fix-stylix:
+	rm ~/.gtkrc-2.0.backup
 	home-manager switch -b backup --flake .#ruslan
-	echo "Remove problematic backup file and run the command again"
