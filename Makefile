@@ -2,6 +2,10 @@
 update:
 	home-manager switch --flake .#ruslan
 
+.PHONY: nixos-conf
+nixos-conf:
+	nixos-rebuild switch --flake .#ThinkPad_Ruslan
+
 .PHONY: clean
 clean:
 	nix-collect-garbage -d

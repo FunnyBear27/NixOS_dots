@@ -18,10 +18,26 @@
 			lib = nixpkgs.lib;
 			system = "x86_64-linux";
 			pkgs = import nixpkgs { 
-			inherit system; 
-			config.allowUnfree = true;
+				inherit system; 
+				config.allowUnfree = true;
 			};
+			host = "ThinkPad_Ruslan";
+			
 		in {
+			nixosConfigurations.${host} = lib.nixosSystem {
+      				inherit system;
+      				modules = [
+        				./hosts/${host}/configuration.nix
+        				./hosts/${host}/hardware-configuration.nix
+
+        				stylix.nixosModules.stylix
+
+        				# OPTIONAL: integrate HM into NixOS (you can skip this if HM is standalone)
+        				# home-manager.nixosModules.home-manager
+        				# { home-manager.users.${username} = import ./home/home.nix; }
+      				];
+			};
+
 			homeConfigurations = {
 				ruslan = home-manager.lib.homeManagerConfiguration {
 					inherit pkgs;
