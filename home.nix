@@ -9,6 +9,7 @@
 		./modules/denv/git/git.nix
 		./modules/cli/nixvim/nixvim.nix
 		./modules/denv/sway/sway.nix
+		./modules/denv/waybar/waybar.nix
 	];
 
 	home = {
@@ -22,7 +23,6 @@
 			obsidian
 			gnumake
 			wofi
-			waybar
 			pavucontrol
 			brightnessctl
 			playerctl
