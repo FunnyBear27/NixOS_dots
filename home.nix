@@ -21,11 +21,22 @@
 			thunderbird
 			obsidian
 			gnumake
+			wofi
+			waybar
+			pavucontrol
+			brightnessctl
+			playerctl
+			grim
+			slurp
+			wl-clipboard
+			mako
 		];
 
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";
 		
 		stateVersion = "23.11";
+
 	};
+	services.mako.enable = true;
 }
