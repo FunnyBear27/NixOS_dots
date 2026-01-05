@@ -34,10 +34,6 @@
         				./hosts/${host}/hardware-configuration.nix
 
         				inputs.stylix.nixosModules.stylix
-
-        				# OPTIONAL: integrate HM into NixOS (you can skip this if HM is standalone)
-        				# home-manager.nixosModules.home-manager
-        				# { home-manager.users.${username} = import ./home/home.nix; }
       				];
 			};
 

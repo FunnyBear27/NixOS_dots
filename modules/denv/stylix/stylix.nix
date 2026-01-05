@@ -10,6 +10,29 @@
 		opacity = {
     			terminal = 0.85;
   		};
+
+		fonts = {
+			serif = {
+      			package = pkgs.departure-mono;
+      			name = "Departure Mono";
+    		};
+
+    		sansSerif = {
+      			package = pkgs.departure-mono;
+      			name = "Departure Mono";
+    		};
+
+    		monospace = {
+      			package = pkgs.departure-mono;
+      			name = "Departure Mono";
+    		};
+
+			emoji = {
+				package = pkgs.nerd-fonts.symbols-only;
+				name = "Symbols";
+			};
+
+		};
 	};
 
 }
