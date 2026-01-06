@@ -12,6 +12,7 @@
 		./modules/denv/waybar/waybar.nix
 		./modules/denv/swappy/swappy.nix
 		./modules/denv/swaylock/swaylock.nix
+		./modules/cli/zsh/zsh.nix
 	];
 
 	home = {
