@@ -25,7 +25,6 @@
 			prettierd
 			
 			vimPlugins.vimtex
-			# texpresso
 		];
 
 		opts = {
@@ -47,7 +46,7 @@
 			vimtex = {
 				enable = true;
 				settings = {
-					compiler_method = "latexrun";
+					compiler_method = "latexmk";
 					view_method = "zathura";
 				};
 			};

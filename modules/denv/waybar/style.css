@@ -32,3 +32,223 @@
 @define-color battery	@aqua;
 @define-color date	@black;
 @define-color time	@white;
+
+* {
+	border: none;
+	border-radius: 0;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	box-shadow: none;
+	text-shadow: none;
+	icon-shadow: none;
+}
+
+#waybar {
+	background: rgba(40, 40, 40, 0.95);
+	font-size: 10pt;
+}
+
+#battery,
+#clock,
+#cpu,
+#language,
+#memory,
+#mode,
+#network,
+#pulseaudio,
+#temperature,
+#tray,
+#backlight,
+#idle_inhibitor,
+#disk,
+#user {
+	padding-left: 8pt;
+	padding-right: 8pt;
+}
+
+#battery.warning.discharging {
+	color: @warning;
+	border-left: 4px solid @warning;
+	border-bottom: 1px solid @warning;
+
+}
+
+#battery.critical.discharging {
+	color: @critical;
+	border-left: 4px solid @critical;
+	border-bottom: 1px solid @critical;
+
+}
+
+#workspaces {
+	background: @black;
+
+	margin: 1px 1px 1px 1px;
+	border-radius: 7px;
+	border: 1px solid @bryellow;
+	padding: 4px;
+}
+
+#workspaces button {
+	font-weight: bold;
+	border-bottom: 1px solid @yellow;
+	border-left: 4px solid @yellow;
+	border-radius: 12px 0px 0px 12px;
+	color: @white;
+	background: @black;
+	font-size: 15px;
+	padding: 3px 14px;
+	margin: 0px 0px 0px 0px;
+}
+
+/* Inactive (on unfocused output) */
+#workspaces button.visible {
+	color: @white;
+	background: @inactive;
+}
+
+/* Active (on focused output) */
+#workspaces button.focused {
+	color: @focused;
+	background: @black;
+	border-left: 4px solid @focused;
+	border-bottom: 1px solid @focused;
+	font-size: 24px;
+}
+
+/* Contains an urgent window */
+#workspaces button.urgent {
+	color: @black;
+	background: @warning;
+}
+
+/* Style when cursor is on the button */
+#workspaces button:hover {
+	background: @black;
+	color: @white;
+}
+
+#pulseaudio {
+	background: @black;
+	color: @sound;
+	border-left: 4px solid @sound;
+	border-bottom: 1px solid @sound;
+	margin: 2px 2px 2px 2px;
+	padding: 8px 10px;
+	font-weight: bold;
+	border-radius: 12px 0px 12px 12px;
+	font-size: 15px;
+
+}
+
+#network {
+	background: @black;
+	color: @network;
+	border-left: 4px solid @network;
+	border-bottom: 1px solid @network;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 10px;
+	font-weight: bold;
+	border-radius: 12px 0px 12px 12px;
+	font-size: 15px;
+
+}
+
+#memory {
+	background: @black;
+	color: @memory;
+	border-left: 2px solid @memory;
+	border-right: 2px solid @memory;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 7px;
+	font-weight: bold;
+	font-size: 15px;
+
+
+}
+
+#cpu {
+	background: @black;
+	color: @cpu;
+	border-left: 4px solid @cpu;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 7px;
+	font-weight: bold;
+	border-radius: 12px 0px 0px 12px;
+	font-size: 15px;
+
+
+}
+
+#temperature {
+	background: @black;
+	color: @temp;
+	border-right: 4px solid @temp;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 7px;
+	font-weight: bold;
+	border-radius: 0px 12px 12px 0px;
+	font-size: 15px;
+
+
+}
+
+#language {
+	background: @layout;
+	color: @black;
+}
+#battery {
+	background: @black;
+	color: @green;
+	border-left: 4px solid @green;
+	border-bottom: 1px solid @green;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 10px;
+	font-weight: bold;
+	border-radius: 12px 0px 12px 12px;
+	font-size: 15px;
+
+}
+
+#tray {
+	background: @date;
+}
+
+#clock {
+	background: @date;
+	color: @white;
+	border-right: 4px solid @yellow;
+	border-left: 4px solid @yellow;
+
+	margin: 2px 2px 2px 2px;
+	padding: 4px 10px;
+	font-weight: bold;
+	border-radius: 12px;
+	font-size: 15px;
+}
+
+#custom-launcher {
+	background: @black;
+	color: @purple;
+	border: 2px solid @purple;
+	border-right: 4px solid @purple;
+	border-left: 4px solid @purple;
+	margin: 0px 15px 0px 0px;
+	padding: 0px 10px;
+	font-weight: bold;
+	border-radius: 12px;
+	font-size: 25px;
+}
+
+#custom-launcher:hover,
+#clock:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover
+{
+	background-color: @bg2;
+}

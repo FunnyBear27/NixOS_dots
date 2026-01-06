@@ -37,6 +37,7 @@
 			zathura
 			texliveFull
 			latexrun
+			zotero
 		];
 
 		username = "ruslan";

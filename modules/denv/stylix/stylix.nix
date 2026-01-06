@@ -7,6 +7,7 @@
 		image = ./Wallpaper.png;
 		polarity = "dark";
 		targets.gtk.enable = true;
+		targets.waybar.enable = false;
 		opacity = {
     			terminal = 0.85;
   		};
