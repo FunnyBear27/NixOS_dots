@@ -8,8 +8,19 @@
 		polarity = "dark";
 		targets.gtk.enable = true;
 		targets.waybar.enable = false;
+
+		targets.zathura.enable = true;
+		targets.zathura.colors.enable = true;
+
+		targets.nixvim.opacity.enable = true;
+		targets.nixvim.transparentBackground = {
+			main = true;
+			numberLine = true;
+			signColumn = true;
+		};
 		opacity = {
-    			terminal = 0.85;
+    			terminal = 0.95;
+				applications = 0.95;
   		};
 
 		fonts = {

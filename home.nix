@@ -13,40 +13,80 @@
 		./modules/denv/swappy/swappy.nix
 		./modules/denv/swaylock/swaylock.nix
 		./modules/cli/zsh/zsh.nix
+		./modules/cli/direnv/direnv.nix
 	];
 
 	home = {
 		packages = with pkgs; [
-			fastfetch
-			tmux
-			thunderbird
-			obsidian
-			gnumake
-			wofi
-			pavucontrol
-			brightnessctl
-			playerctl
-			grim
-			slurp
-			wl-clipboard
-			mako
-			pulseaudio
-			swaylock
-			swayidle
-			swayimg
-			netcat
-			zathura
-			texliveFull
-			latexrun
-			zotero
+			fastfetch # Nice fast fetch util
+			gnumake # Makefiles
+			netcat # nc TCP/IP 
+			tmux # Terminal multiplexer: several sessions/panes/windows in one window
+			eza # Nice ls
+			grim # Grab images from Wayland
+			slurp # Select a region from a Wayland compositor
+			wl-clipboard # Terminal Copy-Paste
+			mako # Notification daemon
+			ripgrep # Faster grep
+			# fzf # Fuzzy finder
+			# fd # Faster "find"
+			# ncdu # Disk usage
+			bat # Nice replacement for "cat"
+			tldr # user-friendly man pages 
+			atop # Comprehensive, historical "top"
+			btop # Modern, minimal "top"
+			htop # Universal, balanced "top"
+			jq # JSON parser for nice print/processor
+			yq # YAML, JSON, INI and XML print/processor
+			tree # Recursively display a directory 
+			openssh # SSH protocol for remote connection
+			wget # Simple downloader for WEB files
+			curl # Web API + requests + Web communication + data transfer
+			rsync # Sync files across netwok
+
+			(python3.withPackages (ps: with ps; [
+    			ipython
+    			pip
+  				]))
+			
+
+			thunderbird # E-Mail service
+			obsidian # Note-Taking app
+			zathura # PDF viewer
+			zotero # PDF manager
+			octave # Free MATLAB alternative
+			gimp # Image editor
+			remmina # Remote connection
+			telegram-desktop
+
+			pavucontrol # PulseAudio Volume Control
+			brightnessctl # Brightness Control
+			playerctl # MPRIS controller
+			pulseaudio # Sound server (Mixing audio from different sources)
+
+			swaylock # SWAY Screen loker
+			swayidle # Daemon for handling idle states of the system
+			swayimg # Image viewer
+			wofi # Launcher program for Wayland
+
+		     # LaTeX package
+			(pkgs.texlive.combine {
+    			inherit (pkgs.texlive)
+      			scheme-full
+      			latexmk;    # explicitly include latexmk
+  			})
+			latexrun # LaTeX wrapper: Feeds .tex files into build env
+
 		];
 
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";
 		
 		stateVersion = "23.11";
-
-
+		pkgs.programs.direnv = {
+  				enable = true;
+ 				nix-direnv.enable = true;
+			};
 	};
 
 	fonts.fontconfig.enable = true;
@@ -64,8 +104,9 @@
 				lock = lock;
 				before-sleep = lock;
 			};
-
 		};
-
+	xdg.mimeApps.defaultApplications = {
+		"application/pdf" = "zathura";
+	};
 
 }

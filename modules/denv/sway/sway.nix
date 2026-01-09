@@ -10,12 +10,17 @@
 
 			terminal = "alacritty";
 			menu = "wofi --show drun";
+			
+			window.hideEdgeBorders = "none";
+			window.titlebar = false;
 
 			gaps = {
 				inner = 3;
 				outer = 0;
 				smartGaps = true;
 			};
+
+			focus.followMouse = "no";
 			
 			bars = [ 
 				{
@@ -24,6 +29,9 @@
 			];
 			assigns = {
 				"3"  = [{ app_id = "firefox"; }];
+				"4"  = [{ app_id = "thunderbird"; }];
+				"5"  = [{ app_id = "Zotero"; }];
+				"6"  = [{ app_id = "Obsidian"; }];
 			};
 
 			keybindings = let
@@ -76,10 +84,6 @@
       				# brightness keys
       				"XF86MonBrightnessUp"   = "exec brightnessctl set +10%";
       				"XF86MonBrightnessDown" = "exec brightnessctl set 10%-";
-
-
-				
-				
       			};
 			input = {
 				"1:1:AT_Translated_Set_2_keyboard" = {
