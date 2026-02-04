@@ -195,8 +195,17 @@
 }
 
 #language {
-	background: @layout;
-	color: @black;
+	background: @black;
+	color: @language;
+	border-left: 4px solid @language;
+	border-bottom: 1px solid @language;
+	margin: 2px 2px 2px 2px;
+	padding: 4px 10px;
+	font-weight: bold;
+	border-radius: 12px 0px 12px 12px;
+	font-size: 15px;
+
+
 }
 #battery {
 	background: @black;

@@ -52,12 +52,19 @@ return {
     <>, & \text{if } <>
 \end{cases}]], { i(1), i(2), i(3), i(4) })),
 
-  s("spl", F([[
+  s("spe", F([[
 \begin{equation}
     \begin{split}
         <>
     \end{split}
 \end{equation}]], { i(1) })),
+
+  s("pmat", F([[
+\begin{pmatrix}
+    <> \\ 
+	<>
+\end{pmatrix}]], { i(1), i(2) })),
+
 
   ------------------------------------------------------------
   -- Lecture note environments
@@ -99,6 +106,7 @@ return {
   s("kt",  F("\\ket{<>}", { i(1) })),
   s("bk",  F("\\braket{<> \\mid <>}", { i(1), i(2) })),
   s("ev",  F("\\expval{<>}", { i(1) })),
+  s("eval",  F("\\eval_{<>}^{<>}", { i(1), i(2) })),
   s("avg", F("\\left\\langle <> \\right\\rangle", { i(1) })),
 
   s("comm",  F("\\left[ <> , <> \\right]", { i(1), i(2) })),
@@ -110,12 +118,14 @@ return {
   s("pd",   F("\\partial_{<>}", { i(1) })),
   s("pdx",  F("\\frac{\\partial <>}{\\partial <>}", { i(1), i(2) })),
   s("ddt",  F("\\frac{\\mathrm{d} <>}{\\mathrm{d} <>}", { i(1), i(2) })),
+  s("I",   F("\\int_{<>}^{<>}", { i(1), i(2) })),
 
   s("lap",  t("\\nabla^{2}")),
   s("grad", F("\\nabla <>", { i(1) })),
   s("div",  F("\\nabla \\cdot <>", { i(1) })),
   s("curl", F("\\nabla \\times <>", { i(1) })),
   s(";h",   t("\\hbar")),
+  
 
   ------------------------------------------------------------
   -- \left ... \right autopairs
@@ -133,6 +143,7 @@ return {
   s(";a",  t("\\alpha")),
   s(";b",  t("\\beta")),
   s(";g",  t("\\gamma")),
+  s(";G",  t("\\Gamma")),
   s(";d",  t("\\delta")),
   s(";D",  t("\\Delta")),
   s(";e",  t("\\epsilon")),
@@ -152,5 +163,9 @@ return {
   s(";F",  t("\\Phi")),
   s(";w",  t("\\omega")),
   s(";W",  t("\\Omega")),
+  s(";Y",  t("\\Psi")),
+  s(";k",  t("\\kappa")),
+  s(";U",  t("\\Upsilon")),
+  s(";c",  t("\\chi")),
 }
 

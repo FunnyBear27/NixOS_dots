@@ -28,9 +28,9 @@
 			wl-clipboard # Terminal Copy-Paste
 			mako # Notification daemon
 			ripgrep # Faster grep
-			# fzf # Fuzzy finder
-			# fd # Faster "find"
-			# ncdu # Disk usage
+			fzf # Fuzzy finder
+			fd # Faster "find"
+			ncdu # Disk usage
 			bat # Nice replacement for "cat"
 			tldr # user-friendly man pages 
 			atop # Comprehensive, historical "top"
@@ -43,13 +43,14 @@
 			wget # Simple downloader for WEB files
 			curl # Web API + requests + Web communication + data transfer
 			rsync # Sync files across netwok
+			unzip # Unzip
+			usbutils # Tools for working with usb devices
 
 			(python3.withPackages (ps: with ps; [
     			ipython
     			pip
   				]))
 			
-
 			thunderbird # E-Mail service
 			obsidian # Note-Taking app
 			zathura # PDF viewer
@@ -58,6 +59,9 @@
 			gimp # Image editor
 			remmina # Remote connection
 			telegram-desktop
+			discord
+			zoom-us
+			eduvpn-client
 
 			pavucontrol # PulseAudio Volume Control
 			brightnessctl # Brightness Control
@@ -68,6 +72,8 @@
 			swayidle # Daemon for handling idle states of the system
 			swayimg # Image viewer
 			wofi # Launcher program for Wayland
+			
+			libGL
 
 		     # LaTeX package
 			(pkgs.texlive.combine {
@@ -75,18 +81,14 @@
       			scheme-full
       			latexmk;    # explicitly include latexmk
   			})
-			latexrun # LaTeX wrapper: Feeds .tex files into build env
-
+			latexrun
 		];
+		file.".zshrc".text = "export LD_LIBRARY_PATH=${pkgs.libGL}/lib/";
 
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";
 		
 		stateVersion = "23.11";
-		pkgs.programs.direnv = {
-  				enable = true;
- 				nix-direnv.enable = true;
-			};
 	};
 
 	fonts.fontconfig.enable = true;

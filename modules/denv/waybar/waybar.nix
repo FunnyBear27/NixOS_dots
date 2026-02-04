@@ -14,7 +14,7 @@
 				height = 30;
 				modules-left = ["custom/launcher" "sway/mode" "sway/workspaces"];
 				modules-center = [ "clock" ];
-				modules-right = ["cpu" "memory" "temperature" "pulseaudio" "network" "battery" "tray"];
+				modules-right = ["cpu" "memory" "temperature" "pulseaudio" "network" "battery" "sway/language" "tray"];
 				
 				       "sway/workspaces" = {
           					disable-scroll = true;
@@ -91,6 +91,11 @@
 					format = " {volume}%";
 					format-muted = " muted"; 
 					on-click = "${pkgs.pavucontrol}/bin/pavucontrol";
+				};
+
+				"sway/language" = {
+    				format = "{short}";
+    				on-click = "${pkgs.sway}/bin/swaymsg input type:keyboard xkb_switch_layout next";
 				};
 				
 				"custom/divider" = {

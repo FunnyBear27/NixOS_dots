@@ -169,7 +169,6 @@
 
 
 		extraConfigLua = ''
-      		-- Better diagnostics UI
       		vim.diagnostic.config({
         		virtual_text = true,
         		float = { 
@@ -200,7 +199,6 @@
 			  end
 			end, { expr = true, silent = true })
 
-      		-- Show diagnostics on hover
       		vim.keymap.set("n", "<leader>dd", vim.diagnostic.open_float, { desc = "Diagnostics float" })
     	'';
 

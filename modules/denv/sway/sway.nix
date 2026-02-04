@@ -87,8 +87,9 @@
       			};
 			input = {
 				"1:1:AT_Translated_Set_2_keyboard" = {
-					xkb_layout = "de";
-					xkb_variant = "nodeadkeys";
+					xkb_layout = "de,ru";
+					xkb_variant = "nodeadkeys,";
+					xkb_options = "grp:win_space_toggle";
 				};
 				"1739:52839:SYNA8022:00_06CB:CE67_Touchpad" = {
 					natural_scroll = "enabled";
