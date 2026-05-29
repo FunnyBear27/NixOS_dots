@@ -46,7 +46,7 @@
 
 #waybar {
 	background: rgba(40, 40, 40, 0.95);
-	font-size: 10pt;
+	font-size: 26pt;
 }
 
 #battery,
@@ -97,7 +97,7 @@
 	border-radius: 12px 0px 0px 12px;
 	color: @white;
 	background: @black;
-	font-size: 15px;
+	font-size: 26px;
 	padding: 3px 14px;
 	margin: 0px 0px 0px 0px;
 }
@@ -114,7 +114,7 @@
 	background: @black;
 	border-left: 4px solid @focused;
 	border-bottom: 1px solid @focused;
-	font-size: 24px;
+	font-size: 35px;
 }
 
 /* Contains an urgent window */
@@ -138,7 +138,7 @@
 	padding: 8px 10px;
 	font-weight: bold;
 	border-radius: 12px 0px 12px 12px;
-	font-size: 15px;
+	font-size: 20px;
 
 }
 
@@ -151,7 +151,7 @@
 	padding: 4px 10px;
 	font-weight: bold;
 	border-radius: 12px 0px 12px 12px;
-	font-size: 15px;
+	font-size: 20px;
 
 }
 
@@ -163,7 +163,7 @@
 	margin: 2px 2px 2px 2px;
 	padding: 4px 7px;
 	font-weight: bold;
-	font-size: 15px;
+	font-size: 20px;
 
 
 }
@@ -176,7 +176,7 @@
 	padding: 4px 7px;
 	font-weight: bold;
 	border-radius: 12px 0px 0px 12px;
-	font-size: 15px;
+	font-size: 20px;
 
 
 }
@@ -189,7 +189,7 @@
 	padding: 4px 7px;
 	font-weight: bold;
 	border-radius: 0px 12px 12px 0px;
-	font-size: 15px;
+	font-size: 20px;
 
 
 }
@@ -203,7 +203,7 @@
 	padding: 4px 10px;
 	font-weight: bold;
 	border-radius: 12px 0px 12px 12px;
-	font-size: 15px;
+	font-size: 20px;
 
 
 }
@@ -216,7 +216,7 @@
 	padding: 4px 10px;
 	font-weight: bold;
 	border-radius: 12px 0px 12px 12px;
-	font-size: 15px;
+	font-size: 20px;
 
 }
 
@@ -234,7 +234,7 @@
 	padding: 4px 10px;
 	font-weight: bold;
 	border-radius: 12px;
-	font-size: 15px;
+	font-size: 20px;
 }
 
 #custom-launcher {
@@ -247,7 +247,7 @@
 	padding: 0px 10px;
 	font-weight: bold;
 	border-radius: 12px;
-	font-size: 25px;
+	font-size: 35px;
 }
 
 #custom-launcher:hover,

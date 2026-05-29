@@ -25,24 +25,31 @@
 
 		fonts = {
 			serif = {
-      			package = pkgs.departure-mono;
-      			name = "Departure Mono";
+      			package = pkgs.nerd-fonts.anonymice;
+      			name = "AnonymicePro Nerd Font Mono";
     		};
 
     		sansSerif = {
-      			package = pkgs.departure-mono;
-      			name = "Departure Mono";
+      			package = pkgs.nerd-fonts.anonymice;
+      			name = "AnonymicePro Nerd Font Mono";
     		};
 
     		monospace = {
-      			package = pkgs.departure-mono;
-      			name = "Departure Mono";
+      			package = pkgs.nerd-fonts.anonymice;
+      			name = "AnonymicePro Nerd Font Mono";
     		};
 
 			emoji = {
 				package = pkgs.nerd-fonts.symbols-only;
 				name = "Symbols";
 			};
+
+			sizes = {
+				applications = 16;
+				desktop = 14;
+				popups = 14;
+				terminal = 15;
+			  };
 
 		};
 	};

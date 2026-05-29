@@ -14,10 +14,16 @@
 		./modules/denv/swaylock/swaylock.nix
 		./modules/cli/zsh/zsh.nix
 		./modules/cli/direnv/direnv.nix
+		./modules/apps/inkscape/inkscape.nix
+		./modules/apps/anki/anki.nix
+		./modules/apps/tor/tor.nix
 	];
 
 	home = {
 		packages = with pkgs; [
+			lsd # Pretty ls
+			foot # Fallback terminal
+			kitty # Fallback terminal
 			fastfetch # Nice fast fetch util
 			gnumake # Makefiles
 			netcat # nc TCP/IP 
@@ -45,6 +51,7 @@
 			rsync # Sync files across netwok
 			unzip # Unzip
 			usbutils # Tools for working with usb devices
+			wev
 
 			(python3.withPackages (ps: with ps; [
     			ipython
@@ -62,6 +69,11 @@
 			discord
 			zoom-us
 			eduvpn-client
+			mullvad-browser
+			brave
+			wireshark
+
+			vlc
 
 			pavucontrol # PulseAudio Volume Control
 			brightnessctl # Brightness Control
@@ -83,7 +95,7 @@
   			})
 			latexrun
 		];
-		file.".zshrc".text = "export LD_LIBRARY_PATH=${pkgs.libGL}/lib/";
+		# file.".zshrc".text = "export LD_LIBRARY_PATH=${pkgs.libGL}/lib/";
 
 		username = "ruslan";
 		homeDirectory = "/home/ruslan";

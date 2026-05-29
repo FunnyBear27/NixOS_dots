@@ -8,14 +8,14 @@
 		extraPackages = with pkgs; [
 			ripgrep
 			fd
-
+				
 			nil
 			lua-language-server
 			rust-analyzer
 			pyright
 			clang-tools
 			texlab
-			nodePackages.vscode-langservers-extracted
+			# nodePackages.vscode-langservers-extracted
 
 			nixfmt-rfc-style
 			stylua
@@ -97,7 +97,7 @@
 					};
 				};
 			};
-
+			
 			treesitter = {
 				enable = true;
 				settings = {
@@ -129,13 +129,14 @@
 			cmp = {
 				enable = true;
 				autoEnableSources = false;
-
+				experimental.ghost_text = true;
 				settings.snippet.expand =  ''
          			function(args)
             			require("luasnip").lsp_expand(args.body)
           			end
         			'';
 				settings.sources = [
+					{ name = "minuet"; }
             		{ name = "nvim_lsp"; }
             		{ name = "path"; }
             		{ name = "buffer"; }
@@ -152,6 +153,37 @@
 
     				"<C-e>" = "cmp.mapping.abort()";
 				};
+			};
+			minuet = {
+				enable = false;
+				config.notify = "debug";
+				n_completions = 1;
+	            context_window = 20000;
+				request_timeout = 6;
+				virtualtext = {
+        			auto_trigger_ft = {};
+        			keymap = {
+            			accept = "<A-A>";
+            			accept_line = "<A-a>";
+						accept_n_lines = "<A-z>";
+						prev = "<A-[>";
+						next = "<A-]>";
+						dismiss = "<A-e>";
+        			};
+    			};
+				provider = "codestral";
+				provider_options = {
+	                codestral = {
+	                    model = "qwen3-coder-30b-a3b";
+	                    end_point = "https://inference.server.physik.uni-muenchen.de/v1/fim/completions";
+	                    api_key = "CODESTRAL_API_KEY";
+	                    stream = true;
+	                    optional = {
+	                        max_tokens = 120;
+	                        temperature = 0.0;
+	                    };
+	                };
+	            };
 			};
 			cmp-nvim-lsp.enable = true;
       		cmp-path.enable = true;
@@ -200,6 +232,29 @@
 			end, { expr = true, silent = true })
 
       		vim.keymap.set("n", "<leader>dd", vim.diagnostic.open_float, { desc = "Diagnostics float" })
+
+			config = function()
+	        require('minuet').setup {
+	            notify = 'debug',
+	            n_completions = 1,
+	            context_window = 20000,
+	            provider = 'codestral',
+	            request_timeout = 6,
+	            provider_options = {
+	                codestral = {
+	                    model = 'qwen3-coder-30b-a3b',
+	                    end_point = 'https://inference.server.physik.uni-muenchen.de/v1/fim/completions',
+	                    api_key = 'CODESTRAL_API_KEY',
+	                    stream = false,
+	                    optional = {
+	                        stop = { '\n\n' },
+	                        max_tokens = 120,
+	                        temperature = 0.0,
+	                    },
+	                },
+	            }
+	        }
+			end
     	'';
 
 		

@@ -91,6 +91,12 @@
 					xkb_variant = "nodeadkeys,";
 					xkb_options = "grp:win_space_toggle";
 				};
+				"1133:45921:MX_Keys_Mac_Keyboard" = {
+					xkb_layout = "de,ru";
+					xkb_variant = "nodeadkeys,";
+					xkb_options = "grp:win_space_toggle,lv3:rwin_switch";
+					xkb_model = "apple";
+				};
 				"1739:52839:SYNA8022:00_06CB:CE67_Touchpad" = {
 					natural_scroll = "enabled";
 					clickfinger_button_map = "lrm";
